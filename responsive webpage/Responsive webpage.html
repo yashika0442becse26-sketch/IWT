@@ -1,0 +1,50 @@
+Responsive webpage    
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Webpage</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+        }
+
+        .box {
+            width: 80%;
+            padding: 2rem;
+            margin: auto;
+            background-color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 5vw;
+            color: blue;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                background-color: pink;
+            }
+
+            .box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+
+        <h1>Responsive Webpage</h1>
+
+        <p>This webpage adjusts according to screen size.</p>
+
+    </div>
+
+</body>
+</html>

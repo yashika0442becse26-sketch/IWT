@@ -1,0 +1,49 @@
+css pseudo classes elements 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        p::first-letter {
+            color: red;
+            font-size: 30px;
+        }
+
+        p::first-line {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Pseudo Classes and Elements</h1>
+
+    <input type="text" placeholder="Enter your name">
+
+    <br><br>
+
+    <button>Click Me</button>
+
+    <p>Welcome to my webpage. I am learning CSS.</p>
+
+</body>
+</html>

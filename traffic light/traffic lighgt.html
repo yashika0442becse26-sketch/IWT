@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Light</title>
+
+    <style>
+        .box {
+            background-color: black;
+            width: 100px;
+            padding: 15px;
+            border-radius: 20px;
+            margin: auto;
+        }
+
+        .light {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin: 10px auto;
+            opacity: 0.3;
+            animation: blink 3s infinite;
+        }
+
+        .red {
+            background-color: red;
+            animation-delay: 0s;
+        }
+
+        .orange {
+            background-color: orange;
+            animation-delay: 1s;
+        }
+
+        .green {
+            background-color: green;
+            animation-delay: 2s;
+        }
+
+        @keyframes blink {
+            0%, 30% {
+                opacity: 1;
+            }
+            35%, 100% {
+                opacity: 0.3;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 align="center">Traffic Light</h2>
+
+    <div class="box">
+        <div class="light red"></div>
+        <div class="light orange"></div>
+        <div class="light green"></div>
+    </div>
+
+</body>
+</html>
